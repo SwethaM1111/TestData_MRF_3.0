@@ -1,0 +1,429 @@
+{
+  "schema_version": "3.0.0",
+  "reporting_entity": {
+    "name": "swetha",
+    "type": "third_party_administrator"
+  },
+  "market_segment": "individual",
+  "reporting_period": {
+    "start": "2026-07-01",
+    "end": "2026-12-31"
+  },
+  "lookback_period": {
+    "start": "2026-07-01",
+    "end": "2027-03-31"
+  },
+  "last_updated_on": "2027-04-01",
+  "attestation": {
+    "statements": [
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 29 CFR 2590.715-2715A3, and the information encoded is true, accurate, and complete as of the date in the file.",
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 45 CFR 147.212, and the information encoded is true, accurate, and complete as of the date in the file."
+    ],
+    "attester": {
+      "name": "Alex Morgan",
+      "title": "Chief Executive Officer",
+      "organization": "AMPS"
+    }
+  },
+  "out_of_network": [
+    {
+      "billing_code_type": "CPT",
+      "billing_code_type_version": "2023",
+      "billing_code": "99214",
+      "description": "Level 4 evaluation and management (E/M) code",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "professional",
+          "service_code": "11",
+          "billing_code_modifiers": [
+            "25"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 150,
+              "billed_charge": 275,
+              "npi": [
+                "1366433195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "HCPCS",
+      "billing_code_type_version": "2023",
+      "billing_code": "A4206",
+      "description": "Syringe with needle, sterile, 1 cc or less, each",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "npi": "3401893439"
+          },
+          "billing_class": "institutional",
+          "setting": "inpatient",
+          "billing_code_modifiers": [
+            "25"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 15,
+              "billed_charge": 277,
+              "npi": [
+                "1366433198"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "MS-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "291",
+      "description": "Heart Failure and Shock",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "inpatient",
+          "payments": [
+            {
+              "allowed_amount": 156,
+              "billed_charge": 285,
+              "npi": [
+                "1366433191"
+              ]
+            },
+            {
+              "allowed_amount": 1503,
+              "billed_charge": 3275,
+              "npi": [
+                "1366433195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "R-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "0050",
+      "description": "Extracranial Vascular Procedures with no substantial complications or comorbidities 1",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "outpatient",
+          "payments": [
+            {
+              "allowed_amount": 10,
+              "billed_charge": 575,
+              "npi": [
+                "1366438195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "S-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "12341",
+      "description": "Procedure",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "outpatient",
+          "billing_code_modifiers": [
+            "52"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 50,
+              "billed_charge": 75,
+              "npi": [
+                "1366933195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "APS-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "1930",
+      "description": "Simple Pneumonia and Pleurisy without Complication/Comorbidity or Major Complication/Comorbidity",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "inpatient",
+          "billing_code_modifiers": [
+            "25"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 151,
+              "billed_charge": 215,
+              "npi": [
+                "1366333195"
+              ]
+            },
+            {
+              "allowed_amount": 150,
+              "billed_charge": 2275,
+              "npi": [
+                "1366833195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "AP-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "089",
+      "description": "Major cranial/facial bone procedures",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "npi": "3491893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "inpatient",
+          "payments": [
+            {
+              "allowed_amount": 159,
+              "billed_charge": 275,
+              "npi": [
+                "1366133195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "APR-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "140",
+      "description": "Chronic Obstructive Pulmonary Disease (COPD) under All Patient Refined Diagnosis Related Groups",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "npi": "3400893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "outpatient",
+          "payments": [
+            {
+              "allowed_amount": 1501,
+              "billed_charge": 2759,
+              "npi": [
+                "1366403195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "APC",
+      "billing_code_type_version": "2023",
+      "billing_code": "5041",
+      "description": "Critical Care under Medicare's Hospital Outpatient Prospective Payment System",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1893430",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "professional",
+          "setting": "inpatient",
+          "service_code": "11",
+          "billing_code_modifiers": [
+            "25"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 159,
+              "billed_charge": 275,
+              "npi": [
+                "1364433195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "NDC",
+      "billing_code_type_version": "2023",
+      "billing_code": "50242-0040-62",
+      "description": "1 VIAL, SINGLE-USE in 1 CARTON / 1.2 mL in 1 VIAL, SINGLE-USE",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "npi": "3488893439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "professional",
+          "service_code": "12",
+          "payments": [
+            {
+              "allowed_amount": 100,
+              "billed_charge": 275,
+              "npi": [
+                "1266433195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "HIPPS",
+      "billing_code_type_version": "2023",
+      "billing_code": "AAA00",
+      "description": "default HIPPS rate code",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1873439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "outpatient",
+          "payments": [
+            {
+              "allowed_amount": 10,
+              "billed_charge": 27,
+              "npi": [
+                "1366413195"
+              ]
+            },
+            {
+              "allowed_amount": 150,
+              "billed_charge": 1275,
+              "npi": [
+                "1166433195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "EAPG",
+      "billing_code_type_version": "2023",
+      "billing_code": "202",
+      "description": "Cesarean Delivery Procedures",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1793439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "institutional",
+          "setting": "inpatient",
+          "billing_code_modifiers": [
+            "25"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 15000,
+              "billed_charge": 27005,
+              "npi": [
+                "1366433155"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "CDT",
+      "billing_code_type_version": "2023",
+      "billing_code": "D0140",
+      "description": "Limited Oral Evaluation",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "ein": "34-1894439",
+            "business_name": "Provider Group One"
+          },
+          "billing_class": "professional",
+          "setting": "outpatient",
+          "service_code": "11",
+          "payments": [
+            {
+              "allowed_amount": 1510,
+              "billed_charge": 2175,
+              "npi": [
+                "1306433195"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "billing_code_type": "RC",
+      "billing_code_type_version": "2023",
+      "billing_code": "0100",
+      "description": "All-inclusive rate — Room and board plus ancillary",
+      "allowed_amounts": [
+        {
+          "tin": {
+            "npi": "3461893439"
+          },
+          "billing_class": "institutional",
+          "setting": "outpatient",
+          "billing_code_modifiers": [
+            "25"
+          ],
+          "payments": [
+            {
+              "allowed_amount": 1503,
+              "billed_charge": 2753,
+              "npi": [
+                "1355433195"
+              ]
+            },
+            {
+              "allowed_amount": 1505,
+              "billed_charge": 2755,
+              "npi": [
+                "1366436195"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

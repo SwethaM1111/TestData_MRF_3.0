@@ -1,0 +1,357 @@
+{
+  "schema_version": "3.0.0",
+  "reporting_entity": {
+    "name": "swetha",
+    "type": "third_party_administrator"
+  },
+  "network": {
+    "network_id": "NETW-003",
+    "network_name": [
+      "Network003"
+    ]
+  },
+  "reporting_period": {
+    "start": "2027-04-01",
+    "end": "2027-06-30"
+  },
+  "last_updated_on": "2027-04-01",
+  "attestation": {
+    "statements": [
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 45 CFR 147.212, and the information encoded is true, accurate, and complete as of the date in the file."
+    ],
+    "attester": {
+      "name": "Alex Morgan",
+      "title": "Chief Executive Officer",
+      "organization": "AMPS"
+    }
+  },
+  "provider_references": [
+    {
+      "provider_group_id": 1,
+      "provider_groups": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "npi": [
+            "1366433195"
+          ]
+        }
+      ]
+    }
+  ],
+  "payment_provisions": [
+    {
+      "provision_id": 1,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 15000
+      },
+      "method": {
+        "negotiated_type": "negotiated",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate"
+      },
+      "contract_text": "Text1"
+    },
+    {
+      "provision_id": 2,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 15000
+      },
+      "method": {
+        "negotiated_type": "derived",
+        "rate": 800,
+        "relation_to_rate": "in_place_of_rate"
+      },
+      "contract_text": "Text2"
+    },
+    {
+      "provision_id": 3,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 15000
+      },
+      "method": {
+        "negotiated_type": "fee schedule",
+        "rate": 801,
+        "relation_to_rate": "greater_of_rate"
+      },
+      "contract_text": "Text3"
+    },
+    {
+      "provision_id": 4,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "per diem",
+        "rate": 80,
+        "relation_to_rate": "lesser_of_rate"
+      },
+      "contract_text": "Text4"
+    },
+    {
+      "provision_id": 5,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate",
+        "basis": "billed_charges",
+        "application": "amount_above_threshold"
+      },
+      "contract_text": "Text5"
+    },
+    {
+      "provision_id": 6,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "in_place_of_rate",
+        "basis": "estimated_cost",
+        "application": "full_amount"
+      },
+      "contract_text": "Text6",
+      "cost_to_charge_ratios": [
+        {
+          "npi": "1366433195",
+          "ratio": 0.35
+        }
+      ]
+    },
+    {
+      "provision_id": 7,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "greater_of_rate",
+        "basis": "allowed_amount",
+        "application": "full_amount"
+      },
+      "contract_text": "Text7"
+    },
+    {
+      "provision_id": 8,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "lesser_of_rate",
+        "basis": "negotiated_rate",
+        "application": "amount_above_threshold"
+      },
+      "contract_text": "Text8"
+    },
+    {
+      "provision_id": 9,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate",
+        "basis": "fee_schedule",
+        "application": "full_amount"
+      },
+      "contract_text": "Text9"
+    },
+    {
+      "provision_id": 10,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "estimated_cost",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "derived",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate"
+      },
+      "contract_text": "Text10",
+      "cost_to_charge_ratios": [
+        {
+          "npi": "1366433195",
+          "ratio": 0.35
+        }
+      ]
+    },
+    {
+      "provision_id": 11,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "allowed_amount",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "in_place_of_rate",
+        "basis": "billed_charges",
+        "application": "full_amount"
+      }
+    },
+    {
+      "provision_id": 12,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "negotiated_rate",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate",
+        "basis": "estimated_cost",
+        "application": "full_amount"
+      },
+      "cost_to_charge_ratios": [
+        {
+          "npi": "1366433195",
+          "ratio": 0.35
+        },
+        {
+          "tin": {
+            "ein": "13-6433195",
+            "business_name": "S1"
+          },
+          "ratio": 0.351
+        }
+      ]
+    },
+    {
+      "provision_id": 13,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "length_of_stay_days",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "per diem",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate"
+      }
+    },
+    {
+      "provision_id": 14,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "estimated_cost",
+        "threshold": 150000
+      },
+      "method": {
+        "negotiated_type": "negotiated",
+        "rate": 80,
+        "relation_to_rate": "in_addition_to_rate"
+      },
+      "cost_to_charge_ratios": [
+        {
+          "npi": "1366433195",
+          "ratio": 0.35
+        }
+      ]
+    }
+  ],
+  "in_network": [
+    {
+      "negotiation_arrangement": "ffs",
+      "billing_code_type": "HCPCS",
+      "billing_code_type_version": "2023",
+      "billing_code": "Q9957",
+      "description": "Inj perflutren lip micros,ml",
+      "negotiated_rates": [
+        {
+          "provider_references": [
+            1
+          ],
+          "negotiated_prices": [
+            {
+              "negotiated_type": "negotiated",
+              "negotiated_rate": 1075.5,
+              "billing_class": "institutional",
+              "setting": "outpatient",
+              "expiration_date": "2027-12-31",
+              "billing_code_modifiers": [
+                "25"
+              ],
+              "payment_provision_ids": [
+                5
+              ],
+              "additional_information": "Record1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "negotiation_arrangement": "ffs",
+      "billing_code_type": "CPT",
+      "billing_code_type_version": "2023",
+      "billing_code": "99213",
+      "description": "Procedure1",
+      "negotiated_rates": [
+        {
+          "provider_references": [
+            1
+          ],
+          "negotiated_prices": [
+            {
+              "negotiated_type": "percentage",
+              "negotiated_rate": 1286,
+              "billing_class": "institutional",
+              "setting": "outpatient",
+              "expiration_date": "2027-12-31",
+              "payment_provision_ids": [
+                8,
+                11,
+                13
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
