@@ -1,0 +1,84 @@
+{
+  "schema_version": "3.0.0",
+  "reporting_entity": {
+    "name": "swetha",
+    "type": "claims_clearinghouse"
+  },
+  "network": {
+    "network_id": "NW005",
+    "network_name": [
+      "Network5"
+    ]
+  },
+  "reporting_period": {
+    "start": "2027-04-01",
+    "end": "2027-06-30"
+  },
+  "last_updated_on": "2027-04-01",
+  "attestation": {
+    "statements": [
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 29 CFR 2590.715-2715A3, and the information encoded is true, accurate, and complete as of the date in the file.",
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 45 CFR 147.212, and the information encoded is true, accurate, and complete as of the date in the file."
+    ],
+    "attester": {
+      "name": "Alex Morgan",
+      "title": "Chief Executive Officer",
+      "organization": "AMPS"
+    }
+  },
+  "provider_references": [
+    {
+      "provider_group_id": 1,
+      "provider_groups": [
+        {
+          "tin": {
+            "npi": "3411893437",
+            "business_name": "Provider Group One"
+          },
+          "npi": [
+            "1366433195"
+          ]
+        }
+      ]
+    },
+    {
+      "provider_group_id": 2,
+      "provider_groups": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group Two"
+          },
+          "npi": [
+            "1366433177"
+          ]
+        }
+      ]
+    }
+  ],
+  "in_network": [
+    {
+      "negotiation_arrangement": "ffs",
+      "billing_code_type": "HCPCS",
+      "billing_code_type_version": "2023",
+      "billing_code": "A0100",
+      "description": "non-emergency transportation; taxi",
+      "negotiated_rates": [
+        {
+          "provider_references": [
+            1
+          ],
+          "negotiated_prices": [
+            {
+              "negotiated_type": "percentage",
+              "negotiated_rate": 1345,
+              "billing_class": "institutional",
+              "setting": "inpatient",
+              "expiration_date": "2027-12-31"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
