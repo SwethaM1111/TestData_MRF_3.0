@@ -1,0 +1,112 @@
+{
+  "schema_version": "3.0.0",
+  "reporting_entity": {
+    "name": "swetha",
+    "type": "claims_clearinghouse"
+  },
+  "network": {
+    "network_id": "NET3",
+    "network_name": [
+      "Preferred Net3"
+    ]
+  },
+  "reporting_period": {
+    "start": "2027-04-01",
+    "end": "2027-06-30"
+  },
+  "last_updated_on": "2027-04-01",
+  "attestation": {
+    "statements": [
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 29 CFR 2590.715-2715A3, and the information encoded is true, accurate, and complete as of the date in the file.",
+      "To the best of its knowledge and belief, this plan or issuer has included all applicable information in accordance with the requirements of 45 CFR 147.212, and the information encoded is true, accurate, and complete as of the date in the file."
+    ],
+    "attester": {
+      "name": "Alex Morgan",
+      "title": "Chief Executive Officer",
+      "organization": "AMPS"
+    }
+  },
+  "provider_groups": [
+    {
+      "provider_group_id": 1001,
+      "providers": [
+        {
+          "tin": {
+            "ein": "34-1893439",
+            "business_name": "Provider Group One"
+          },
+          "npi": [
+            "1366433195"
+          ]
+        }
+      ]
+    }
+   ],
+  "payment_provisions": [
+    {
+      "provision_id": 1,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 50000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "basis": "billed_charges",
+        "application": "amount_above_threshold",
+        "relation_to_rate": "in_addition_to_rate"
+      },
+      "contract_text": "80% reimbursement above $50,000 billed charges."
+    }],
+	"capitation_arrangements": [
+    {
+      "capitation_id": 1,
+      "description": "Primary Care PMPM Agreement",
+      "provider_group_ids": [
+        1001
+      ],
+      "rate": 25.5,
+      "covered_services": [
+        {
+          "billing_code_type": "CPT",
+          "billing_code_type_version": "2026",
+          "range_start": "99201",
+          "range_end": "99215"
+        }
+      ],
+      "expiration_date": "2026-12-31"
+    }],
+  "in_network": [
+    {
+      "negotiation_arrangement": "ffs",
+      "billing_code_type": "APS-DRG",
+      "billing_code_type_version": "2023",
+      "billing_code": "1930",
+      "description": "Acute & Subacute Endocarditis",
+      "negotiated_rates": [
+        {
+          "provider_group_ids": [
+            1001
+          ],
+          "negotiated_prices": [
+            {
+              "negotiated_type": "negotiated",
+              "negotiated_rate": 175.0,
+              "billing_class": "professional",
+              "setting": "outpatient",
+              "service_code": [
+                "11"
+              ],
+              "expiration_date": "2026-12-31",
+              "payment_provision_ids": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
