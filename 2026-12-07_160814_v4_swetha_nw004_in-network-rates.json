@@ -26,13 +26,13 @@
       "organization": "AMPS"
     }
   },
-  "provider_references": [
+  "provider_groups": [
     {
-      "provider_group_id": 1,
-      "provider_groups": [
+      "provider_group_id": 1001,
+      "providers": [
         {
           "tin": {
-            "npi": "3411893437",
+            "ein": "34-1893439",
             "business_name": "Provider Group One"
           },
           "npi": [
@@ -40,45 +40,74 @@
           ]
         }
       ]
-    },
-    {
-      "provider_group_id": 2,
-      "provider_groups": [
-        {
-          "tin": {
-            "ein": "34-1893439",
-            "business_name": "Provider Group Two"
-          },
-          "npi": [
-            "1366433177"
-          ]
-        }
-      ]
     }
-  ],
+   ],
+  "payment_provisions": [
+    {
+      "provision_id": 1,
+      "provision_type": "outlier",
+      "applies_to": "referenced_rates",
+      "trigger": {
+        "measure": "billed_charges",
+        "threshold": 50000
+      },
+      "method": {
+        "negotiated_type": "percentage",
+        "rate": 80,
+        "basis": "billed_charges",
+        "application": "amount_above_threshold",
+        "relation_to_rate": "in_addition_to_rate"
+      },
+      "contract_text": "80% reimbursement above $50,000 billed charges."
+    }],
+	"capitation_arrangements": [
+    {
+      "capitation_id": 1,
+      "description": "Primary Care PMPM Agreement",
+      "provider_group_ids": [
+        1001
+      ],
+      "rate": 25.5,
+      "covered_services": [
+        {
+          "billing_code_type": "CPT",
+          "billing_code_type_version": "2026",
+          "range_start": "99201",
+          "range_end": "99215"
+        }
+      ],
+      "expiration_date": "2026-12-31"
+    }],
   "in_network": [
     {
       "negotiation_arrangement": "ffs",
-      "billing_code_type": "HCPCS",
+      "billing_code_type": "APS-DRG",
       "billing_code_type_version": "2023",
-      "billing_code": "Q9957",
-      "description": "Injection, perflutren lipid microspheres, per ml.",
+      "billing_code": "1930",
+      "description": "Acute & Subacute Endocarditis",
       "negotiated_rates": [
         {
-          "provider_references": [
-            2
+          "provider_group_ids": [
+            1001
           ],
           "negotiated_prices": [
             {
-              "negotiated_type": "fee schedule",
-              "negotiated_rate": 234,
-              "billing_class": "institutional",
-              "setting": "inpatient",
-              "expiration_date": "2027-12-31"
+              "negotiated_type": "negotiated",
+              "negotiated_rate": 175.0,
+              "billing_class": "professional",
+              "setting": "outpatient",
+              "service_code": [
+                "11"
+              ],
+              "expiration_date": "2026-12-31",
+              "payment_provision_ids": [
+                1
+              ]
             }
           ]
         }
       ]
     }
   ]
+
 }
