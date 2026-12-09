@@ -227,7 +227,7 @@
     },
     "small_group": {
       "description": "Allowed amounts for out-of-network services — small group",
-      "location": "https://github.com/SwethaM1111/TestData_MRF_3.0/blob/main/2026-12-07_162602_v2_swetha_smallgroup_allowed-amounts.json"
+      "location": "https://raw.githubusercontent.com/SwethaM1111/TestData_MRF_3.0/refs/heads/main/2026-12-07_162602_v2_swetha_smallgroup_allowed-amounts.json"
     },
     "individual": {
       "description": "Allowed amounts for out-of-network services — individual",
